@@ -1,0 +1,35 @@
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.key
+*.pem
+secrets.*
+secrets/
+
+# Personal Windows event exports and diagnostics
+*.evtx
+*.etl
+*.wer
+
+# Packet captures; review and add only sanitized samples intentionally
+*.pcap
+*.pcapng
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+Thumbs.db
+Desktop.ini
+
+# Local editor settings
+.vscode/
+.idea/
+.DS_Store
