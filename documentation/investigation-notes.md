@@ -2,6 +2,8 @@
 
 These notes document the repository owner's hands-on work in a controlled, single-machine Windows SOC home lab. The accompanying screenshots are the owner's captures and are shared as captured. The searches below are transcribed from the visible Splunk search bars in those screenshots; they are not newly invented examples.
 
+This is a selected evidence record, not a complete inventory of all activities the repository owner performed. The additional activity beyond these screenshots remains the owner's work even where this file does not describe it.
+
 The captured searches use the displayed `index=main` index and Windows event log sourcetypes. Results depend on the data and time range in the lab. The screenshots show Splunk searches and results; this document does not claim that the searches ran against a production environment.
 
 ## Windows Security log review
@@ -74,6 +76,10 @@ index=main sourcetype="XmlWinEventLog:Microsoft-Windows-Sysmon/Operational" 1
 ### Network connections — screenshot 06
 
 Screenshot 06 shows Event ID 3 results. The captured event XML includes process image, protocol, source and destination addresses, ports, and destination hostname/name. Screenshots 07 and 08 show extracted DNS and network fields. No separate SPL for those field extractions is included here because it is not visible in the supplied screenshots.
+
+## Other screenshot-backed activities
+
+The screenshot set also documents Sysmon DNS and network field review (screenshots 07–08), group membership changes (screenshot 13), a Defender process investigation (screenshot 14), and a PowerShell process investigation (screenshot 15). These are additional work areas beyond the SPL searches transcribed above. The captures support the activity descriptions, but do not show report exports or the SPL behind every view.
 
 ## Dashboard captured
 
