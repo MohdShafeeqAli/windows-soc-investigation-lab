@@ -14,6 +14,10 @@ The screenshots document Windows security and Sysmon events, login investigation
 
 The screenshots are shared as captured, with visible details, at the project owner's direction.
 
+## Investigation notes
+
+[Read the investigation notes and Splunk searches transcribed from the screenshots](documentation/investigation-notes.md).
+
 ## Scope
 
 This is a learning project in a controlled home-lab environment. It does not describe an enterprise production environment or a real-world incident.
