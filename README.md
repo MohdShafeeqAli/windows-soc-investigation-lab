@@ -4,16 +4,20 @@ A controlled, single-machine Windows home lab for practicing security monitoring
 
 ## Project focus
 
-The lab uses Windows Event Logs, Sysmon, Splunk, and Wireshark to support Windows security monitoring and investigation practice.
+The lab uses Windows Event Logs, Sysmon, Splunk, and Wireshark for Windows security monitoring and investigation practice.
+
+## Screenshots
+
+The screenshots document Windows security and Sysmon events, login investigations, process and network investigations, extracted event fields, group membership changes, Defender and PowerShell process investigations, and a SOC monitoring dashboard.
+
+[Browse all 15 screenshots](screenshots/)
+
+The screenshots are shared as captured, with visible details, at the project owner's direction.
 
 ## Scope
 
 This is a learning project in a controlled home-lab environment. It does not describe an enterprise production environment or a real-world incident.
 
-## Project materials
+## Safe handling
 
-Screenshots and other project materials have been prepared for this lab. They are not yet included in this repository. Add the actual materials and documentation as they are published, after reviewing them for sensitive information.
-
-## Safe sharing
-
-Do not commit passwords, tokens, API keys, private keys, personal Windows event exports, or captures containing sensitive data. Review logs and screenshots before publishing them.
+Do not commit passwords, tokens, API keys, or private keys. Review any additional logs or captures before publishing them.
