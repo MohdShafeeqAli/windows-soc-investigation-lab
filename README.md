@@ -18,6 +18,10 @@ The screenshots are shared as captured, with visible details, at the project own
 
 [Read the investigation notes and Splunk searches transcribed from the screenshots](documentation/investigation-notes.md).
 
+## Full project report
+
+[Read the supplied report text](documentation/Pasted%20text.txt).
+
 ## Scope
 
 This is a learning project in a controlled home-lab environment. It does not describe an enterprise production environment or a real-world incident.
@@ -25,6 +29,3 @@ This is a learning project in a controlled home-lab environment. It does not des
 ## Safe handling
 
 Do not commit passwords, tokens, API keys, or private keys. Review any additional logs or captures before publishing them.
-
-
-Full project report: [Windows Security Monitoring and SOC Investigation Home Lab](documentation/windows-security-monitoring-soc-investigation-home-lab.md)
