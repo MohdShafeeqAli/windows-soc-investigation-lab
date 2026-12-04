@@ -20,7 +20,9 @@ The screenshots are shared as captured, with visible details, at the project own
 
 ## Full project report
 
-[Read the supplied report text](documentation/Pasted%20text.txt).
+[Download the formatted Word report](documentation/Windows_Security_Monitoring_SOC_Investigation_Home_Lab.docx).
+
+[Open the plain-text source](documentation/Pasted%20text.txt).
 
 ## Scope
 
