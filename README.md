@@ -25,3 +25,6 @@ This is a learning project in a controlled home-lab environment. It does not des
 ## Safe handling
 
 Do not commit passwords, tokens, API keys, or private keys. Review any additional logs or captures before publishing them.
+
+
+Full project report: [Windows Security Monitoring and SOC Investigation Home Lab](documentation/windows-security-monitoring-soc-investigation-home-lab.md)
